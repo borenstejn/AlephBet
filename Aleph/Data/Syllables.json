@@ -1,0 +1,184 @@
+{
+  "syllables": [
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567801",
+      "characters": "בָּ",
+      "phonetic": "ba",
+      "type": "open",
+      "components": ["ב", "ָ"],
+      "audioFileName": "syllable_ba.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567802",
+      "characters": "מָ",
+      "phonetic": "ma",
+      "type": "open",
+      "components": ["מ", "ָ"],
+      "audioFileName": "syllable_ma.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567803",
+      "characters": "לָ",
+      "phonetic": "la",
+      "type": "open",
+      "components": ["ל", "ָ"],
+      "audioFileName": "syllable_la.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567804",
+      "characters": "שָׁ",
+      "phonetic": "sha",
+      "type": "open",
+      "components": ["ש", "ָ"],
+      "audioFileName": "syllable_sha.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567805",
+      "characters": "נָ",
+      "phonetic": "na",
+      "type": "open",
+      "components": ["נ", "ָ"],
+      "audioFileName": "syllable_na.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567806",
+      "characters": "רָ",
+      "phonetic": "ra",
+      "type": "open",
+      "components": ["ר", "ָ"],
+      "audioFileName": "syllable_ra.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567807",
+      "characters": "מֵ",
+      "phonetic": "me",
+      "type": "open",
+      "components": ["מ", "ֵ"],
+      "audioFileName": "syllable_me.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567808",
+      "characters": "לֵ",
+      "phonetic": "le",
+      "type": "open",
+      "components": ["ל", "ֵ"],
+      "audioFileName": "syllable_le.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567809",
+      "characters": "בֵּ",
+      "phonetic": "be",
+      "type": "open",
+      "components": ["ב", "ֵ"],
+      "audioFileName": "syllable_be.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567810",
+      "characters": "לִי",
+      "phonetic": "li",
+      "type": "open",
+      "components": ["ל", "ִ", "י"],
+      "audioFileName": "syllable_li.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567811",
+      "characters": "מִי",
+      "phonetic": "mi",
+      "type": "open",
+      "components": ["מ", "ִ", "י"],
+      "audioFileName": "syllable_mi.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567812",
+      "characters": "כִּי",
+      "phonetic": "ki",
+      "type": "open",
+      "components": ["כ", "ִ", "י"],
+      "audioFileName": "syllable_ki.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567813",
+      "characters": "לוֹ",
+      "phonetic": "lo",
+      "type": "open",
+      "components": ["ל", "וֹ"],
+      "audioFileName": "syllable_lo.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567814",
+      "characters": "כֹּ",
+      "phonetic": "ko",
+      "type": "open",
+      "components": ["כ", "ֹ"],
+      "audioFileName": "syllable_ko.m4a",
+      "level": 6
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567815",
+      "characters": "בַּר",
+      "phonetic": "bar",
+      "type": "closed",
+      "components": ["ב", "ַ", "ר"],
+      "audioFileName": "syllable_bar.m4a",
+      "level": 7
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567816",
+      "characters": "לֵב",
+      "phonetic": "lev",
+      "type": "closed",
+      "components": ["ל", "ֵ", "ב"],
+      "audioFileName": "syllable_lev.m4a",
+      "level": 7
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567817",
+      "characters": "בֵּן",
+      "phonetic": "ben",
+      "type": "closed",
+      "components": ["ב", "ֵ", "ן"],
+      "audioFileName": "syllable_ben.m4a",
+      "level": 7
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567818",
+      "characters": "מֶלֶךְ",
+      "phonetic": "melekh",
+      "type": "closed",
+      "components": ["מ", "ֶ", "ל", "ֶ", "ך"],
+      "audioFileName": "syllable_melekh.m4a",
+      "level": 7
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567819",
+      "characters": "אֶת",
+      "phonetic": "et",
+      "type": "closed",
+      "components": ["א", "ֶ", "ת"],
+      "audioFileName": "syllable_et.m4a",
+      "level": 7
+    },
+    {
+      "id": "S1B2C3D4-E5F6-7890-ABCD-EF1234567820",
+      "characters": "שֵׁם",
+      "phonetic": "shem",
+      "type": "closed",
+      "components": ["ש", "ֵ", "ם"],
+      "audioFileName": "syllable_shem.m4a",
+      "level": 7
+    }
+  ]
+}
